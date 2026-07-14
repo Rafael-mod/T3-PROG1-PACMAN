@@ -1,0 +1,12 @@
+export LD_LIBRARY_PATH=/home/rafael/Documentos/SFML-3.1.0/lib
+
+g++ pacmanceleste.cpp -o teste_sfml -std=c++17 -I"/home/rafael/Documentos/SFML-3.1.0/include" -L"/home/rafael/Documentos/SFML-3.1.0/lib" -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
+
+3. O comando para rodar o jogo depois de compilado:
+Bash
+
+./teste_sfml
+
+Agora o seu compilador vai pegar os arquivos certinhos da pasta Documentos, e os erros de versão não vão mais aparecer! Pode rodar e ver se o Pacman abre na sua tela.
+
+ln -s /usr/lib/x86_64-linux-gnu/libFLAC.so.14 /home/rafael/Documentos/SFML-3.1.0/lib/libFLAC.so.12
